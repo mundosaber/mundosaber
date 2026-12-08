@@ -251,6 +251,7 @@ img { max-width: 100%; height: auto; }
 .share-btn { display: inline-flex; align-items: center; gap: .45rem; border: 1px solid var(--border); border-radius: 999px; padding: .5rem 1rem; font-size: .86rem; font-weight: 600; color: var(--navy); background: var(--white); cursor: pointer; min-height: 44px; }
 .share-btn:hover { border-color: var(--gold); color: var(--gold-dark); }
 .share-btn svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 2; }
+.share-btn svg.threads-icon { fill: currentColor; stroke: none; } /* Threads glyph is a filled logo, not a stroke icon */
 .prev-next { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; margin: 2rem 0; }
 .prev-next a { border: 1px solid var(--border); border-radius: 10px; padding: 1.1rem 1.2rem; display: block; }
 .prev-next a:hover { border-color: var(--gold); }
