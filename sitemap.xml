@@ -193,12 +193,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mundosaber-gepc.onrender.com/es/curiosidades/datos-fascinantes-cuerpo-humano.html</loc>
-    <lastmod>2026-10-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://mundosaber-gepc.onrender.com/es/curiosidades/la-ciencia-de-los-suenos.html</loc>
     <lastmod>2026-10-12</lastmod>
     <changefreq>monthly</changefreq>
@@ -242,12 +236,6 @@
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/es/educacion/aprender-ingles-desde-cero.html</loc>
-    <lastmod>2026-10-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://mundosaber-gepc.onrender.com/es/educacion/como-aprender-rapido.html</loc>
     <lastmod>2026-10-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -337,12 +325,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mundosaber-gepc.onrender.com/es/fe/la-fuerza-interior.html</loc>
-    <lastmod>2026-10-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://mundosaber-gepc.onrender.com/es/fe/oracion-de-la-manana.html</loc>
     <lastmod>2026-10-12</lastmod>
     <changefreq>monthly</changefreq>
@@ -380,12 +362,6 @@
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/es/noticias-virales/casete-vhs-hallado-2640-metros-profundidad.html</loc>
-    <lastmod>2026-10-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://mundosaber-gepc.onrender.com/es/noticias-virales/como-detectar-noticias-falsas.html</loc>
     <lastmod>2026-10-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -457,12 +433,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mundosaber-gepc.onrender.com/pt/curiosidades/dados-fascinantes-corpo-humano.html</loc>
-    <lastmod>2026-10-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://mundosaber-gepc.onrender.com/pt/curiosidades/maravilhas-da-natureza.html</loc>
     <lastmod>2026-10-12</lastmod>
     <changefreq>monthly</changefreq>
@@ -500,12 +470,6 @@
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/pt/educacao/aprender-ingles-do-zero.html</loc>
-    <lastmod>2026-10-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://mundosaber-gepc.onrender.com/pt/educacao/como-aprender-rapido.html</loc>
     <lastmod>2026-10-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -560,12 +524,6 @@
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/pt/educacao/tecnicas-leitura-dinamica.html</loc>
-    <lastmod>2026-10-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://mundosaber-gepc.onrender.com/pt/fe/a-forca-interior.html</loc>
     <lastmod>2026-10-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -626,12 +584,6 @@
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/pt/fe/vencer-o-medo-com-fe.html</loc>
-    <lastmod>2026-10-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://mundosaber-gepc.onrender.com/pt/noticias-virais/como-detectar-noticias-falsas.html</loc>
     <lastmod>2026-10-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -830,162 +782,240 @@
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/pt/curiosidades/o-que-e-deja-vu-e-por-que-acontece.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/curiosidades/o-que-e-deja-vu-e-por-que-acontece.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/curiosidades/o-que-e-deja-vu-e-por-que-acontece.html"/>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/pt/curiosidades/por-que-a-musica-da-arrepios-frisson.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/curiosidades/por-que-a-musica-da-arrepios-frisson.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/curiosidades/por-que-a-musica-da-arrepios-frisson.html"/>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/pt/curiosidades/por-que-o-ceu-e-azul-e-o-por-do-sol-e-vermelho.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/curiosidades/por-que-o-ceu-e-azul-e-o-por-do-sol-e-vermelho.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/curiosidades/por-que-el-cielo-es-azul-atardeceres-rojos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/curiosidades/por-que-o-ceu-e-azul-e-o-por-do-sol-e-vermelho.html"/>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/pt/educacao/aprender-ao-longo-da-vida-depois-dos-40.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/educacao/aprender-ao-longo-da-vida-depois-dos-40.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/educacao/aprender-ao-longo-da-vida-depois-dos-40.html"/>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/pt/educacao/habito-de-leitura-como-criar-rotina-leitura-diaria.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/educacao/habito-de-leitura-como-criar-rotina-leitura-diaria.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/educacao/habito-de-leitura-como-criar-rotina-leitura-diaria.html"/>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/pt/educacao/medo-de-matematica-como-vencer-ansiedade.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/educacao/medo-de-matematica-como-vencer-ansiedade.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/educacao/medo-de-matematica-como-vencer-ansiedade.html"/>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/pt/fe/fe-e-bem-estar-o-que-diz-a-ciencia.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/fe/fe-e-bem-estar-o-que-diz-a-ciencia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/fe/fe-e-bem-estar-o-que-diz-a-ciencia.html"/>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/pt/fe/fe-em-familia-como-transmitir-fe-aos-filhos.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/fe/fe-em-familia-como-transmitir-fe-aos-filhos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/fe/fe-em-familia-como-transmitir-fe-aos-filhos.html"/>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/pt/fe/silencio-espiritual-como-orar-em-silencio.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/fe/silencio-espiritual-como-orar-em-silencio.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/fe/el-silencio-que-escucha-oracion-fe.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/fe/silencio-espiritual-como-orar-em-silencio.html"/>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/pt/noticias-virais/maior-floresta-marinha-tropical-abrolhos.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/noticias-virais/maior-floresta-marinha-tropical-abrolhos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/noticias-virais/maior-floresta-marinha-tropical-abrolhos.html"/>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/pt/noticias-virais/telescopio-roman-nasa-primeiras-imagens-300-milhoes-estrelas.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/noticias-virais/telescopio-roman-nasa-primeiras-imagens-300-milhoes-estrelas.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/noticias-virais/telescopio-roman-nasa-primeiras-imagens-300-milhoes-estrelas.html"/>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/pt/noticias-virais/wallabies-42000-anos-travessia-mar-indonesia.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/noticias-virais/wallabies-42000-anos-travessia-mar-indonesia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/noticias-virais/wallabies-42000-anos-travessia-mar-indonesia.html"/>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/pt/saude/parar-de-fumar-o-que-acontece-com-o-corpo.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/saude/parar-de-fumar-o-que-acontece-com-o-corpo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/saude/parar-de-fumar-o-que-acontece-com-o-corpo.html"/>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/pt/saude/quantos-passos-por-dia-voce-precisa.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/saude/quantos-passos-por-dia-voce-precisa.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/saude/quantos-passos-por-dia-voce-precisa.html"/>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/pt/saude/vitamina-d-quanto-sol-voce-precisa.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/saude/vitamina-d-quanto-sol-voce-precisa.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/saude/vitamina-d-quanto-sol-voce-precisa.html"/>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/es/curiosidades/por-que-bostezamos-bostezo-contagioso-ciencia.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/curiosidades/por-que-bostezamos-bostezo-contagioso-ciencia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/curiosidades/por-que-bostezamos-bostezo-contagioso-ciencia.html"/>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/es/curiosidades/por-que-el-cielo-es-azul-atardeceres-rojos.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/curiosidades/por-que-el-cielo-es-azul-atardeceres-rojos.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/curiosidades/por-que-o-ceu-e-azul-e-o-por-do-sol-e-vermelho.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/curiosidades/por-que-el-cielo-es-azul-atardeceres-rojos.html"/>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/es/curiosidades/por-que-se-nos-pone-la-piel-de-gallina.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/curiosidades/por-que-se-nos-pone-la-piel-de-gallina.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/curiosidades/por-que-se-nos-pone-la-piel-de-gallina.html"/>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/es/educacion/aprender-de-los-errores-fracaso-productivo.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/educacion/aprender-de-los-errores-fracaso-productivo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/educacion/aprender-de-los-errores-fracaso-productivo.html"/>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/es/educacion/aprender-idioma-despues-de-los-40-cerebro.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/educacion/aprender-idioma-despues-de-los-40-cerebro.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/educacion/aprender-idioma-despues-de-los-40-cerebro.html"/>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/es/educacion/escribir-a-mano-vs-teclado-apuntes-memoria.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/educacion/escribir-a-mano-vs-teclado-apuntes-memoria.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/educacion/escribir-a-mano-vs-teclado-apuntes-memoria.html"/>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/es/fe/el-silencio-que-escucha-oracion-fe.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/fe/el-silencio-que-escucha-oracion-fe.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/fe/silencio-espiritual-como-orar-em-silencio.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/fe/el-silencio-que-escucha-oracion-fe.html"/>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/es/fe/fe-contra-la-soledad-comunidad.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/fe/fe-contra-la-soledad-comunidad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/fe/fe-contra-la-soledad-comunidad.html"/>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/es/fe/perdonarse-a-uno-mismo-fe.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/fe/perdonarse-a-uno-mismo-fe.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/fe/perdonarse-a-uno-mismo-fe.html"/>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/es/noticias-virales/nueva-serpiente-thamnophis-citlaltepetl-mexico-60-anos.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/noticias-virales/nueva-serpiente-thamnophis-citlaltepetl-mexico-60-anos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/noticias-virales/nueva-serpiente-thamnophis-citlaltepetl-mexico-60-anos.html"/>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/es/noticias-virales/nuevo-escorpion-brilla-luz-ultravioleta-atacama-4000-metros.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/noticias-virales/nuevo-escorpion-brilla-luz-ultravioleta-atacama-4000-metros.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/noticias-virales/nuevo-escorpion-brilla-luz-ultravioleta-atacama-4000-metros.html"/>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/es/noticias-virales/tardigrados-podrian-sobrevivir-1000-anos-marte.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/noticias-virales/tardigrados-podrian-sobrevivir-1000-anos-marte.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/noticias-virales/tardigrados-podrian-sobrevivir-1000-anos-marte.html"/>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/es/salud/caminar-despues-de-comer-beneficios-glucosa.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/salud/caminar-despues-de-comer-beneficios-glucosa.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/salud/caminar-despues-de-comer-beneficios-glucosa.html"/>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/es/salud/fuerza-de-agarre-indicador-salud-longevidad.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/salud/fuerza-de-agarre-indicador-salud-longevidad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/salud/fuerza-de-agarre-indicador-salud-longevidad.html"/>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/es/salud/luz-de-la-manana-ritmo-circadiano-sueno.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/salud/luz-de-la-manana-ritmo-circadiano-sueno.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/salud/luz-de-la-manana-ritmo-circadiano-sueno.html"/>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/es/noticias-virales/velociraptor-cuatro-especies-estudio-pnas.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/noticias-virales/velociraptor-cuatro-especies-estudio-pnas.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/noticias-virales/velociraptor-cuatro-especies-estudio-pnas.html"/>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/pt/curiosidades/por-que-os-gatos-ronronam-ciencia-do-ronrono.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/curiosidades/por-que-os-gatos-ronronam-ciencia-do-ronrono.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/curiosidades/por-que-os-gatos-ronronam-ciencia-do-ronrono.html"/>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/es/salud/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq><priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/pt/saude/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq><priority>0.9</priority>
   </url>
 </urlset>

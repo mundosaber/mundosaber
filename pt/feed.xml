@@ -2,16 +2,18 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>MundoSaber em Português</title>
-    <link>https://mundosaber.onrender.com/pt/</link>
+    <link>https://mundosaber-gepc.onrender.com/pt/</link>
     <description>Educação, fé, notícias virais verificadas e curiosidades fascinantes em português.</description>
     <language>pt</language>
     <image>
       <url>https://mundosaber-gepc.onrender.com/assets/images/mundosaber-logo.webp</url>
       <title>MundoSaber em Português</title>
-      <link>https://mundosaber.onrender.com/pt/</link>
+      <link>https://mundosaber-gepc.onrender.com/pt/</link>
     </image>
         
-    <item>
+    
+
+<item>
       <title>Por que os gatos ronronam? A ciência por trás do som que acalma e pode até ajudar a curar</title>
       <link>https://mundosaber-gepc.onrender.com/pt/curiosidades/por-que-os-gatos-ronronam-ciencia-do-ronrono.html</link>
       <description>Os gatos ronronam graças a um oscilador neural no cérebro que faz os músculos da laringe vibrarem cerca de 25 vezes por segundo. Entenda a ciência do ronrono — do filhote que busca a mãe ao pedido de comida que imita o choro de um bebê.</description>
@@ -139,7 +141,7 @@
       <pubDate>8 Dec 2026 08:00:00 +0000</pubDate>
       <guid>https://mundosaber-gepc.onrender.com/pt/noticias-virais/wallabies-42000-anos-travessia-mar-indonesia.html</guid>
     </item>
-<atom:link href="https://mundosaber.onrender.com/pt/feed.xml" rel="self" type="application/rss+xml"/>
+<atom:link href="https://mundosaber-gepc.onrender.com/pt/feed.xml" rel="self" type="application/rss+xml"/>
         <item>
       <title>Como aprender inglês do zero: guia realista para brasileiros (2026)</title>
       <link>https://mundosaber-gepc.onrender.com/pt/educacao/aprender-ingles-do-zero.html</link>

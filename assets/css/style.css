@@ -217,7 +217,8 @@ img { max-width: 100%; height: auto; }
 .article-hero .container { max-width: 800px; }
 .article-hero h1 { color: var(--white); font-size: 2.2rem; margin: .7rem 0 .9rem; }
 .article-hero .meta { color: rgba(255,255,255,.75); font-size: .9rem; display: flex; gap: 1.1rem; flex-wrap: wrap; }
-.article-visual { height: 300px; background: linear-gradient(135deg, var(--navy-light) 0%, #34345e 60%, var(--navy) 100%); display: flex; align-items: center; justify-content: center; }
+.article-visual { max-width: 1200px; margin: 1.5rem auto 0; padding: 0 1.25rem; }
+.article-visual img { width: 100%; height: auto; display: block; border-radius: 10px; }
 .article-visual svg { width: 80px; height: 80px; stroke: rgba(212,168,83,.55); fill: none; stroke-width: 1.1; }
 .article-content { max-width: 800px; margin: 0 auto; padding: 2.4rem 1.25rem 1rem; }
 .article-content > p:first-of-type::first-letter, .dropcap::first-letter {

@@ -2,15 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>MundoSaber en Español</title>
-    <link>https://mundosaber.onrender.com/es/</link>
+    <link>https://mundosaber-gepc.onrender.com/es/</link>
     <description>Educación, fe, noticias virales verificadas y curiosidades fascinantes en español.</description>
     <language>es</language>
     <image>
       <url>https://mundosaber-gepc.onrender.com/assets/images/mundosaber-logo.webp</url>
       <title>MundoSaber en Español</title>
-      <link>https://mundosaber.onrender.com/es/</link>
+      <link>https://mundosaber-gepc.onrender.com/es/</link>
     </image>
-            <item>
+            
+
+<item>
       <title>Velociraptor no era una sola especie: el estudio de PNAS que identifica cuatro especies ocultas</title>
       <link>https://mundosaber-gepc.onrender.com/es/noticias-virales/velociraptor-cuatro-especies-estudio-pnas.html</link>
       <description>Un estudio de PNAS liderado por James G. Napoli demuestra que los fósiles clasificados como Velociraptor mongoliensis esconden cuatro especies distintas, gracias a un nuevo método estadístico llamado PRION.</description>
@@ -138,7 +140,7 @@
       <pubDate>8 Dec 2026 08:00:00 +0000</pubDate>
       <guid>https://mundosaber-gepc.onrender.com/es/noticias-virales/tardigrados-podrian-sobrevivir-1000-anos-marte.html</guid>
     </item>
-<atom:link href="https://mundosaber.onrender.com/es/feed.xml" rel="self" type="application/rss+xml"/>
+<atom:link href="https://mundosaber-gepc.onrender.com/es/feed.xml" rel="self" type="application/rss+xml"/>
         <item>
       <title>Cómo aprender inglés desde cero: guía realista para hispanohablantes (2026)</title>
       <link>https://mundosaber-gepc.onrender.com/es/educacion/aprender-ingles-desde-cero.html</link>
