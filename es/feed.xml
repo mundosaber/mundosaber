@@ -10,7 +10,127 @@
       <title>MundoSaber en Español</title>
       <link>https://mundosaber.onrender.com/es/</link>
     </image>
-    <atom:link href="https://mundosaber.onrender.com/es/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+      <title>Aprender de los errores: el fracaso productivo que duplica la comprensión, según la ciencia</title>
+      <link>https://mundosaber-gepc.onrender.com/es/educacion/aprender-de-los-errores-fracaso-productivo.html</link>
+      <description>Intentarlo antes de que te lo expliquen no es perder el tiempo: un metaanálisis de 53 estudios muestra que equivocarse primero mejora la comprensión y la transferencia. Así funciona el fracaso productivo.</description>
+      <category>Educación</category>
+      <pubDate>8 Dec 2026 08:00:00 +0000</pubDate>
+      <guid>https://mundosaber-gepc.onrender.com/es/educacion/aprender-de-los-errores-fracaso-productivo.html</guid>
+    </item>
+    <item>
+      <title>Aprender un idioma después de los 40: tu cerebro sigue siendo capaz (y la ciencia lo confirma)</title>
+      <link>https://mundosaber-gepc.onrender.com/es/educacion/aprender-idioma-despues-de-los-40-cerebro.html</link>
+      <description>¿Se puede aprender un idioma a los 40, 50 o 60? La investigación dice que sí: el cerebro adulto conserva su plasticidad y estudiar una lengua mejora la atención, la memoria y la flexibilidad mental.</description>
+      <category>Educación</category>
+      <pubDate>8 Dec 2026 08:00:00 +0000</pubDate>
+      <guid>https://mundosaber-gepc.onrender.com/es/educacion/aprender-idioma-despues-de-los-40-cerebro.html</guid>
+    </item>
+    <item>
+      <title>Caminar 10 minutos después de comer reduce el azúcar en sangre: lo que encontró la ciencia</title>
+      <link>https://mundosaber-gepc.onrender.com/es/salud/caminar-despues-de-comer-beneficios-glucosa.html</link>
+      <description>Caminar 10 minutos después de comer reduce la subida de azúcar en sangre: un estudio con 41 adultos con diabetes tipo 2 lo midió. Cómo, cuándo y a qué ritmo hacerlo.</description>
+      <category>Salud</category>
+      <pubDate>8 Dec 2026 08:00:00 +0000</pubDate>
+      <guid>https://mundosaber-gepc.onrender.com/es/salud/caminar-despues-de-comer-beneficios-glucosa.html</guid>
+    </item>
+    <item>
+      <title>El silencio que escucha: cómo callar por dentro fortalece la oración y la fe</title>
+      <link>https://mundosaber-gepc.onrender.com/es/fe/el-silencio-que-escucha-oracion-fe.html</link>
+      <description>Orar no es solo hablar: el silencio también es oración. La ciencia muestra que callar calma el cuerpo y despeja la mente, y la tradición espiritual lo practica desde hace siglos.</description>
+      <category>Fe</category>
+      <pubDate>8 Dec 2026 08:00:00 +0000</pubDate>
+      <guid>https://mundosaber-gepc.onrender.com/es/fe/el-silencio-que-escucha-oracion-fe.html</guid>
+    </item>
+    <item>
+      <title>Escribir a mano o en el teclado: qué dice la ciencia sobre tomar apuntes y recordar mejor</title>
+      <link>https://mundosaber-gepc.onrender.com/es/educacion/escribir-a-mano-vs-teclado-apuntes-memoria.html</link>
+      <description>Un estudio de 2024 con EEG muestra que escribir a mano activa mucho más el cerebro que teclear. Descubre cuándo conviene cada método y cómo combinarlos para recordar mejor.</description>
+      <category>Educación</category>
+      <pubDate>8 Dec 2026 08:00:00 +0000</pubDate>
+      <guid>https://mundosaber-gepc.onrender.com/es/educacion/escribir-a-mano-vs-teclado-apuntes-memoria.html</guid>
+    </item>
+    <item>
+      <title>La fe contra la soledad: por qué nadie debería caminar solo (y qué dice la OMS)</title>
+      <link>https://mundosaber-gepc.onrender.com/es/fe/fe-contra-la-soledad-comunidad.html</link>
+      <description>Una de cada seis personas en el mundo se siente sola, según la OMS. La fe no elimina la soledad por arte de magia, pero ofrece lo que más falta hace: pertenencia, sentido y gente que camina contigo.</description>
+      <category>Fe</category>
+      <pubDate>8 Dec 2026 08:00:00 +0000</pubDate>
+      <guid>https://mundosaber-gepc.onrender.com/es/fe/fe-contra-la-soledad-comunidad.html</guid>
+    </item>
+    <item>
+      <title>La fuerza de agarre predice tu salud mejor que la tensión: el estudio de 140.000 personas</title>
+      <link>https://mundosaber-gepc.onrender.com/es/salud/fuerza-de-agarre-indicador-salud-longevidad.html</link>
+      <description>La fuerza de agarre predice la salud mejor que la tensión arterial: en 139.691 personas, cada 5 kg menos de agarre se asoció a un 16 % más de mortalidad. Qué mide y cómo mejorarla.</description>
+      <category>Salud</category>
+      <pubDate>8 Dec 2026 08:00:00 +0000</pubDate>
+      <guid>https://mundosaber-gepc.onrender.com/es/salud/fuerza-de-agarre-indicador-salud-longevidad.html</guid>
+    </item>
+    <item>
+      <title>La luz de la mañana ajusta tu reloj interno y mejora el sueño: la ciencia del ritmo circadiano</title>
+      <link>https://mundosaber-gepc.onrender.com/es/salud/luz-de-la-manana-ritmo-circadiano-sueno.html</link>
+      <description>La luz de la mañana ajusta tu reloj interno: la ciencia muestra que el día luminoso y la noche oscura mejoran el sueño y el ánimo. Cómo aprovecharla en 10 minutos.</description>
+      <category>Salud</category>
+      <pubDate>8 Dec 2026 08:00:00 +0000</pubDate>
+      <guid>https://mundosaber-gepc.onrender.com/es/salud/luz-de-la-manana-ritmo-circadiano-sueno.html</guid>
+    </item>
+    <item>
+      <title>Nueva serpiente Thamnophis citlaltepetl: la especie que esperó 60 años en un museo de México</title>
+      <link>https://mundosaber-gepc.onrender.com/es/noticias-virales/nueva-serpiente-thamnophis-citlaltepetl-mexico-60-anos.html</link>
+      <description>Una serpiente guardada desde 1965 en un museo resultó ser una especie nueva. Así descubrió un estudiante a Thamnophis citlaltepetl, de los bosques de niebla de México.</description>
+      <category>Noticias Virales</category>
+      <pubDate>8 Dec 2026 08:00:00 +0000</pubDate>
+      <guid>https://mundosaber-gepc.onrender.com/es/noticias-virales/nueva-serpiente-thamnophis-citlaltepetl-mexico-60-anos.html</guid>
+    </item>
+    <item>
+      <title>Nuevo escorpión Brachistosternus ascotan brilla con luz ultravioleta a 4.000 metros en Atacama</title>
+      <link>https://mundosaber-gepc.onrender.com/es/noticias-virales/nuevo-escorpion-brilla-luz-ultravioleta-atacama-4000-metros.html</link>
+      <description>Brachistosternus ascotan, un escorpión nuevo que brilla bajo la luz ultravioleta, vive solo en dos sitios volcánicos del altiplano chileno, a más de 3.700 metros.</description>
+      <category>Noticias Virales</category>
+      <pubDate>8 Dec 2026 08:00:00 +0000</pubDate>
+      <guid>https://mundosaber-gepc.onrender.com/es/noticias-virales/nuevo-escorpion-brilla-luz-ultravioleta-atacama-4000-metros.html</guid>
+    </item>
+    <item>
+      <title>Perdonarse a uno mismo: el paso de fe que libera la culpa y devuelve la paz</title>
+      <link>https://mundosaber-gepc.onrender.com/es/fe/perdonarse-a-uno-mismo-fe.html</link>
+      <description>Perdonarse a uno mismo es el perdón más difícil y el más necesario. La ciencia muestra que se asocia con mejor salud mental, y la fe lo llama gracia: un nuevo comienzo que no depende de ser perfecto.</description>
+      <category>Fe</category>
+      <pubDate>8 Dec 2026 08:00:00 +0000</pubDate>
+      <guid>https://mundosaber-gepc.onrender.com/es/fe/perdonarse-a-uno-mismo-fe.html</guid>
+    </item>
+    <item>
+      <title>Por qué bostezamos (y por qué el bostezo se contagia): lo que dice la ciencia</title>
+      <link>https://mundosaber-gepc.onrender.com/es/curiosidades/por-que-bostezamos-bostezo-contagioso-ciencia.html</link>
+      <description>Bostezar no es solo cansancio: la ciencia cree que enfría el cerebro y sincroniza al grupo. Descubre por qué el bostezo se contagia y qué dice de tu empatía.</description>
+      <category>Curiosidades</category>
+      <pubDate>8 Dec 2026 08:00:00 +0000</pubDate>
+      <guid>https://mundosaber-gepc.onrender.com/es/curiosidades/por-que-bostezamos-bostezo-contagioso-ciencia.html</guid>
+    </item>
+    <item>
+      <title>Por qué el cielo es azul y los atardeceres son rojos: la física de la luz</title>
+      <link>https://mundosaber-gepc.onrender.com/es/curiosidades/por-que-el-cielo-es-azul-atardeceres-rojos.html</link>
+      <description>El cielo es azul y los atardeceres rojos por el mismo fenómeno: la dispersión de Rayleigh. La luz del sol se separa en colores al cruzar la atmósfera.</description>
+      <category>Curiosidades</category>
+      <pubDate>8 Dec 2026 08:00:00 +0000</pubDate>
+      <guid>https://mundosaber-gepc.onrender.com/es/curiosidades/por-que-el-cielo-es-azul-atardeceres-rojos.html</guid>
+    </item>
+    <item>
+      <title>Por qué se nos pone la piel de gallina: el reflejo heredado de nuestros antepasados peludos</title>
+      <link>https://mundosaber-gepc.onrender.com/es/curiosidades/por-que-se-nos-pone-la-piel-de-gallina.html</link>
+      <description>La piel de gallina es un reflejo antiguo: el frío, el miedo y la música activan los mismos músculos diminutos. Descubre la ciencia de la piloerección y el escalofrío musical.</description>
+      <category>Curiosidades</category>
+      <pubDate>8 Dec 2026 08:00:00 +0000</pubDate>
+      <guid>https://mundosaber-gepc.onrender.com/es/curiosidades/por-que-se-nos-pone-la-piel-de-gallina.html</guid>
+    </item>
+    <item>
+      <title>Tardígrados en Marte: los osos de agua podrían sobrevivir más de 1.000 años dormidos</title>
+      <link>https://mundosaber-gepc.onrender.com/es/noticias-virales/tardigrados-podrian-sobrevivir-1000-anos-marte.html</link>
+      <description>Casi 6.000 tardígrados deshidratados pasaron cuatro semanas en un Marte simulado. El estudio de Penn State calcula que podrían sobrevivir más de 1.000 años.</description>
+      <category>Noticias Virales</category>
+      <pubDate>8 Dec 2026 08:00:00 +0000</pubDate>
+      <guid>https://mundosaber-gepc.onrender.com/es/noticias-virales/tardigrados-podrian-sobrevivir-1000-anos-marte.html</guid>
+    </item>
+<atom:link href="https://mundosaber.onrender.com/es/feed.xml" rel="self" type="application/rss+xml"/>
         <item>
       <title>Cómo aprender inglés desde cero: guía realista para hispanohablantes (2026)</title>
       <link>https://mundosaber-gepc.onrender.com/es/educacion/aprender-ingles-desde-cero.html</link>
