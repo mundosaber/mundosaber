@@ -10,14 +10,14 @@
     <loc>https://mundosaber-gepc.onrender.com/es/</loc>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/"/>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>daily</changefreq><priority>1.0</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/pt/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/"/>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>daily</changefreq><priority>1.0</priority>
   </url>
   <url>
@@ -1010,12 +1010,12 @@
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/es/salud/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq><priority>0.9</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/pt/saude/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq><priority>0.9</priority>
   </url>
   <url>
@@ -1646,6 +1646,76 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/saude/respiracao-diafragmatica-como-fazer-beneficios-ciencia.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/saude/respiracao-diafragmatica-como-fazer-beneficios-ciencia.html"/>
     <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/es/curiosidades/por-que-nos-sonrojamos-ciencia-darwin.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/curiosidades/por-que-nos-sonrojamos-ciencia-darwin.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/curiosidades/por-que-nos-sonrojamos-ciencia-darwin.html"/>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/es/educacion/leer-en-voz-alta-efecto-produccion-memoria-estudio.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/educacion/leer-en-voz-alta-efecto-produccion-memoria-estudio.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/educacion/leer-en-voz-alta-efecto-produccion-memoria-estudio.html"/>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/es/fe/oracion-de-la-noche-examen-ignacio-dormir-en-paz.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/fe/oracion-de-la-noche-examen-ignacio-dormir-en-paz.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/fe/oracion-de-la-noche-examen-ignacio-dormir-en-paz.html"/>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/es/noticias-virales/nueva-planta-celosia-tanjorensis-india-177-anos.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/noticias-virales/nueva-planta-celosia-tanjorensis-india-177-anos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/noticias-virales/nueva-planta-celosia-tanjorensis-india-177-anos.html"/>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/es/salud/dolor-de-espalda-baja-que-funciona-ejercicio-ciencia.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/salud/dolor-de-espalda-baja-que-funciona-ejercicio-ciencia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/salud/dolor-de-espalda-baja-que-funciona-ejercicio-ciencia.html"/>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/pt/curiosidades/por-que-nao-conseguimos-fazer-cocegas-em-nos-mesmos.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/curiosidades/por-que-nao-conseguimos-fazer-cocegas-em-nos-mesmos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/curiosidades/por-que-nao-conseguimos-fazer-cocegas-em-nos-mesmos.html"/>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/pt/educacao/metodo-sq3r-leitura-ativa-lembrar-o-que-le.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/educacao/metodo-sq3r-leitura-ativa-lembrar-o-que-le.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/educacao/metodo-sq3r-leitura-ativa-lembrar-o-que-le.html"/>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/pt/fe/fe-e-descanso-aprender-a-parar-sem-culpa.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/fe/fe-e-descanso-aprender-a-parar-sem-culpa.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/fe/fe-e-descanso-aprender-a-parar-sem-culpa.html"/>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/pt/noticias-virais/v3101-cyg-ana-branca-ana-marrom-nasceram-juntas.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/noticias-virais/v3101-cyg-ana-branca-ana-marrom-nasceram-juntas.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/noticias-virais/v3101-cyg-ana-branca-ana-marrom-nasceram-juntas.html"/>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/pt/saude/treino-de-forca-depois-dos-50-sarcopenia-musculos.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/saude/treino-de-forca-depois-dos-50-sarcopenia-musculos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/saude/treino-de-forca-depois-dos-50-sarcopenia-musculos.html"/>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
 </urlset>
