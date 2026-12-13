@@ -10,14 +10,14 @@
     <loc>https://mundosaber-gepc.onrender.com/es/</loc>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/"/>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>daily</changefreq><priority>1.0</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/pt/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/"/>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>daily</changefreq><priority>1.0</priority>
   </url>
   <url>
@@ -1010,12 +1010,12 @@
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/es/salud/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq><priority>0.9</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/pt/saude/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq><priority>0.9</priority>
   </url>
   <url>
@@ -1856,6 +1856,76 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/saude/equilibrio-uma-perna-10-segundos-teste-saude-estudo.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/saude/equilibrio-uma-perna-10-segundos-teste-saude-estudo.html"/>
     <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/es/curiosidades/por-que-buhos-giran-cabeza-270-grados-ciencia.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/curiosidades/por-que-buhos-giran-cabeza-270-grados-ciencia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/curiosidades/por-que-buhos-giran-cabeza-270-grados-ciencia.html"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/es/educacion/ejemplos-resueltos-aprender-mejor-ciencia.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/educacion/ejemplos-resueltos-aprender-mejor-ciencia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/educacion/ejemplos-resueltos-aprender-mejor-ciencia.html"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/es/fe/rezar-por-otros-oracion-intercesion-fe.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/fe/rezar-por-otros-oracion-intercesion-fe.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/fe/rezar-por-otros-oracion-intercesion-fe.html"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/es/noticias-virales/nueva-arana-barro-cryptothele-dorotabo-tailandia.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/noticias-virales/nueva-arana-barro-cryptothele-dorotabo-tailandia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/noticias-virales/nueva-arana-barro-cryptothele-dorotabo-tailandia.html"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/es/salud/caminar-hacia-atras-beneficios-ciencia.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/salud/caminar-hacia-atras-beneficios-ciencia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/salud/caminar-hacia-atras-beneficios-ciencia.html"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/pt/curiosidades/por-que-formigas-nao-se-perdem-feromonios-ciencia.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/curiosidades/por-que-formigas-nao-se-perdem-feromonios-ciencia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/curiosidades/por-que-formigas-nao-se-perdem-feromonios-ciencia.html"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/pt/educacao/autoexplicacao-estudar-melhor-ciencia.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/educacao/autoexplicacao-estudar-melhor-ciencia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/educacao/autoexplicacao-estudar-melhor-ciencia.html"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/pt/fe/fe-e-escuta-ouvir-o-outro-pratica-espiritual.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/fe/fe-e-escuta-ouvir-o-outro-pratica-espiritual.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/fe/fe-e-escuta-ouvir-o-outro-pratica-espiritual.html"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/pt/noticias-virais/gokakelys-eos-tartaruga-66-milhoes-anos-india.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/noticias-virais/gokakelys-eos-tartaruga-66-milhoes-anos-india.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/noticias-virais/gokakelys-eos-tartaruga-66-milhoes-anos-india.html"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/pt/saude/respirar-pelo-nariz-ou-pela-boca-ciencia.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/saude/respirar-pelo-nariz-ou-pela-boca-ciencia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/saude/respirar-pelo-nariz-ou-pela-boca-ciencia.html"/>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
 </urlset>
