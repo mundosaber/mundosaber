@@ -10,14 +10,14 @@
     <loc>https://mundosaber-gepc.onrender.com/es/</loc>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/"/>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq><priority>1.0</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/pt/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/"/>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq><priority>1.0</priority>
   </url>
   <url>
@@ -1010,12 +1010,12 @@
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/es/salud/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq><priority>0.9</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/pt/saude/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq><priority>0.9</priority>
   </url>
   <url>
@@ -2276,6 +2276,76 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/saude/caminhar-5-minutos-cada-30-minutos-sentado-acucar-pressao.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/saude/caminhar-5-minutos-cada-30-minutos-sentado-acucar-pressao.html"/>
     <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/es/curiosidades/por-que-espejos-invierten-izquierda-derecha-fisica.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/curiosidades/por-que-espejos-invierten-izquierda-derecha-fisica.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/curiosidades/por-que-espejos-invierten-izquierda-derecha-fisica.html"/>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/es/educacion/dibujar-para-recordar-efecto-dibujo-memoria-estudio-waterloo.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/educacion/dibujar-para-recordar-efecto-dibujo-memoria-estudio-waterloo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/educacion/dibujar-para-recordar-efecto-dibujo-memoria-estudio-waterloo.html"/>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/es/fe/descanso-semanal-fe-aprender-a-parar-un-dia-reposo.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/fe/descanso-semanal-fe-aprender-a-parar-un-dia-reposo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/fe/descanso-semanal-fe-aprender-a-parar-un-dia-reposo.html"/>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/es/noticias-virales/erupciones-explosivas-6500-metros-abismo-challenger-pacifico.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/noticias-virales/erupciones-explosivas-6500-metros-abismo-challenger-pacifico.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/noticias-virales/erupciones-explosivas-6500-metros-abismo-challenger-pacifico.html"/>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/es/salud/fuerza-muscular-dos-dias-semana-oms-salud-adultos.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/salud/fuerza-muscular-dos-dias-semana-oms-salud-adultos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/salud/fuerza-muscular-dos-dias-semana-oms-salud-adultos.html"/>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/pt/curiosidades/por-que-temos-impressoes-digitais-ciencia-tato-aderencia.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/curiosidades/por-que-temos-impressoes-digitais-ciencia-tato-aderencia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/curiosidades/por-que-temos-impressoes-digitais-ciencia-tato-aderencia.html"/>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/pt/educacao/ler-em-voz-alta-memoria-efeito-producao-estudos.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/educacao/ler-em-voz-alta-memoria-efeito-producao-estudos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/educacao/ler-em-voz-alta-memoria-efeito-producao-estudos.html"/>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/pt/fe/advento-quatro-semanas-esperanca-preparacao-natal.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/fe/advento-quatro-semanas-esperanca-preparacao-natal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/fe/advento-quatro-semanas-esperanca-preparacao-natal.html"/>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/pt/noticias-virais/sorex-miipuvuchi-nova-especie-musaranho-colorado-80-anos.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/noticias-virais/sorex-miipuvuchi-nova-especie-musaranho-colorado-80-anos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/noticias-virais/sorex-miipuvuchi-nova-especie-musaranho-colorado-80-anos.html"/>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/pt/saude/forca-de-preensao-manual-saude-longevidade-estudo.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/saude/forca-de-preensao-manual-saude-longevidade-estudo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/saude/forca-de-preensao-manual-saude-longevidade-estudo.html"/>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
 </urlset>
