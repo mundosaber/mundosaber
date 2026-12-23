@@ -10,14 +10,14 @@
     <loc>https://mundosaber-gepc.onrender.com/es/</loc>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/"/>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq><priority>1.0</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/pt/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/"/>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq><priority>1.0</priority>
   </url>
   <url>
@@ -1010,12 +1010,12 @@
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/es/salud/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq><priority>0.9</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/pt/saude/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq><priority>0.9</priority>
   </url>
   <url>
@@ -3956,6 +3956,76 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/saude/oms-primeira-orientacao-integrada-gripe-covid-vsr-vacinas-antivirais.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/saude/oms-primeira-orientacao-integrada-gripe-covid-vsr-vacinas-antivirais.html"/>
     <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/es/curiosidades/por-que-palomitas-maiz-explotan-180-grados-presion-ciencia.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/curiosidades/por-que-palomitas-maiz-explotan-180-grados-presion-ciencia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/curiosidades/por-que-palomitas-maiz-explotan-180-grados-presion-ciencia.html"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/es/educacion/leer-ficcion-literaria-empatia-teoria-mente-ciencia-metaanalisis.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/educacion/leer-ficcion-literaria-empatia-teoria-mente-ciencia-metaanalisis.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/educacion/leer-ficcion-literaria-empatia-teoria-mente-ciencia-metaanalisis.html"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/es/fe/fe-y-sabiduria-pedir-a-dios-santiago-1-5-decisiones-dificiles.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/fe/fe-y-sabiduria-pedir-a-dios-santiago-1-5-decisiones-dificiles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/fe/fe-y-sabiduria-pedir-a-dios-santiago-1-5-decisiones-dificiles.html"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/es/noticias-virales/isometrus-nigropatellatus-nuevo-escorpion-sri-lanka-128-anos.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/noticias-virales/isometrus-nigropatellatus-nuevo-escorpion-sri-lanka-128-anos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/noticias-virales/isometrus-nigropatellatus-nuevo-escorpion-sri-lanka-128-anos.html"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/es/salud/bano-tibio-antes-dormir-40-grados-1-2-horas-sueno-ciencia.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/salud/bano-tibio-antes-dormir-40-grados-1-2-horas-sueno-ciencia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/salud/bano-tibio-antes-dormir-40-grados-1-2-horas-sueno-ciencia.html"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/pt/curiosidades/por-que-enjoamos-no-carro-cinetose-conflito-olhos-ouvido-interno.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/curiosidades/por-que-enjoamos-no-carro-cinetose-conflito-olhos-ouvido-interno.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/curiosidades/por-que-enjoamos-no-carro-cinetose-conflito-olhos-ouvido-interno.html"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/pt/educacao/planejar-antes-de-escrever-melhora-texto-redacao-ciencia.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/educacao/planejar-antes-de-escrever-melhora-texto-redacao-ciencia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/educacao/planejar-antes-de-escrever-melhora-texto-redacao-ciencia.html"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/pt/fe/fe-e-criatividade-criar-como-oracao-bezalel-exodo-31.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/fe/fe-e-criatividade-criar-como-oracao-bezalel-exodo-31.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/fe/fe-e-criatividade-criar-como-oracao-bezalel-exodo-31.html"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/pt/noticias-virais/isometrus-nigropatellatus-nova-especie-escorpiao-arvore-sri-lanka-128-anos.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/noticias-virais/isometrus-nigropatellatus-nova-especie-escorpiao-arvore-sri-lanka-128-anos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/noticias-virais/isometrus-nigropatellatus-nova-especie-escorpiao-arvore-sri-lanka-128-anos.html"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/pt/saude/medir-pressao-arterial-em-casa-do-jeito-certo-5-minutos-descanso.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/saude/medir-pressao-arterial-em-casa-do-jeito-certo-5-minutos-descanso.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/saude/medir-pressao-arterial-em-casa-do-jeito-certo-5-minutos-descanso.html"/>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
 </urlset>
