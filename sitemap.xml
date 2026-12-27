@@ -10,14 +10,14 @@
     <loc>https://mundosaber-gepc.onrender.com/es/</loc>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/"/>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq><priority>1.0</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/pt/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/"/>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq><priority>1.0</priority>
   </url>
   <url>
@@ -1010,12 +1010,12 @@
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/es/salud/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq><priority>0.9</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/pt/saude/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq><priority>0.9</priority>
   </url>
   <url>
@@ -4796,6 +4796,76 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/noticias-virais/viscum-album-genoma-94-bilhoes-letras-recorde-guinness-60-metros.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/noticias-virais/viscum-album-genoma-94-bilhoes-letras-recorde-guinness-60-metros.html"/>
     <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/es/curiosidades/por-que-tenemos-cejas-sudor-expresion-reconocer-caras-ciencia.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/curiosidades/por-que-tenemos-cejas-sudor-expresion-reconocer-caras-ciencia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/curiosidades/por-que-tenemos-cejas-sudor-expresion-reconocer-caras-ciencia.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/es/educacion/corregir-examen-dia-siguiente-retroalimentacion-diferida-aprender-mejor-ciencia.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/educacion/corregir-examen-dia-siguiente-retroalimentacion-diferida-aprender-mejor-ciencia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/educacion/corregir-examen-dia-siguiente-retroalimentacion-diferida-aprender-mejor-ciencia.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/es/fe/lamentaciones-3-22-23-misericordias-nuevas-cada-manana-grande-fidelidad-fe.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/fe/lamentaciones-3-22-23-misericordias-nuevas-cada-manana-grande-fidelidad-fe.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/fe/lamentaciones-3-22-23-misericordias-nuevas-cada-manana-grande-fidelidad-fe.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/es/noticias-virales/cuasar-j1504-6252-mas-lejano-630-millones-anos-big-bang-webb-euclid.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/noticias-virales/cuasar-j1504-6252-mas-lejano-630-millones-anos-big-bang-webb-euclid.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/noticias-virales/cuasar-j1504-6252-mas-lejano-630-millones-anos-big-bang-webb-euclid.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/es/salud/vitamina-b5-acido-pantotenico-cuanta-necesitas-dia-5-mg-fuentes.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/salud/vitamina-b5-acido-pantotenico-cuanta-necesitas-dia-5-mg-fuentes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/salud/vitamina-b5-acido-pantotenico-cuanta-necesitas-dia-5-mg-fuentes.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/pt/curiosidades/por-que-camaleoes-mudam-de-cor-nanocristais-guanina-ciencia.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/curiosidades/por-que-camaleoes-mudam-de-cor-nanocristais-guanina-ciencia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/curiosidades/por-que-camaleoes-mudam-de-cor-nanocristais-guanina-ciencia.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/pt/educacao/gestos-com-as-maos-aprender-matematica-criancas-ciencia.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/educacao/gestos-com-as-maos-aprender-matematica-criancas-ciencia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/educacao/gestos-com-as-maos-aprender-matematica-criancas-ciencia.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/pt/fe/salmo-121-meu-socorro-vem-do-senhor-guarda-que-nao-dorme.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/fe/salmo-121-meu-socorro-vem-do-senhor-guarda-que-nao-dorme.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/fe/salmo-121-meu-socorro-vem-do-senhor-guarda-que-nao-dorme.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/pt/noticias-virais/spirocerus-kiakhtensis-cranio-antilope-china-1996-duas-especies-uma.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/noticias-virais/spirocerus-kiakhtensis-cranio-antilope-china-1996-duas-especies-uma.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/noticias-virais/spirocerus-kiakhtensis-cranio-antilope-china-1996-duas-especies-uma.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/pt/saude/cromo-quanto-voce-precisa-por-dia-35-25-mcg-fontes-suplementos.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/saude/cromo-quanto-voce-precisa-por-dia-35-25-mcg-fontes-suplementos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/saude/cromo-quanto-voce-precisa-por-dia-35-25-mcg-fontes-suplementos.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
 </urlset>
