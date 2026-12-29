@@ -10,14 +10,14 @@
     <loc>https://mundosaber-gepc.onrender.com/es/</loc>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/"/>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq><priority>1.0</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/pt/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/"/>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq><priority>1.0</priority>
   </url>
   <url>
@@ -1010,12 +1010,12 @@
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/es/salud/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq><priority>0.9</priority>
   </url>
   <url>
     <loc>https://mundosaber-gepc.onrender.com/pt/saude/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq><priority>0.9</priority>
   </url>
   <url>
@@ -5216,6 +5216,76 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/saude/molibdenio-quanto-voce-precisa-por-dia-45-mcg-fontes-limite.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/saude/molibdenio-quanto-voce-precisa-por-dia-45-mcg-fontes-limite.html"/>
     <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/es/curiosidades/por-que-camellos-joroba-grasa-no-agua-desierto-ciencia.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/curiosidades/por-que-camellos-joroba-grasa-no-agua-desierto-ciencia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/curiosidades/por-que-camellos-joroba-grasa-no-agua-desierto-ciencia.html"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/es/educacion/aula-rompecabezas-jigsaw-aronson-1971-aprendizaje-cooperativo-ciencia.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/educacion/aula-rompecabezas-jigsaw-aronson-1971-aprendizaje-cooperativo-ciencia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/educacion/aula-rompecabezas-jigsaw-aronson-1971-aprendizaje-cooperativo-ciencia.html"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/es/fe/hebreos-11-1-fe-certeza-lo-que-se-espera-conviccion-no-se-ve.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/fe/hebreos-11-1-fe-certeza-lo-que-se-espera-conviccion-no-se-ve.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/fe/hebreos-11-1-fe-certeza-lo-que-se-espera-conviccion-no-se-ve.html"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/es/noticias-virales/jiangzhousaurus-huacaii-dinosaurio-166-millones-anos-tres-esqueletos-chongqing.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/noticias-virales/jiangzhousaurus-huacaii-dinosaurio-166-millones-anos-tres-esqueletos-chongqing.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/noticias-virales/jiangzhousaurus-huacaii-dinosaurio-166-millones-anos-tres-esqueletos-chongqing.html"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/es/salud/ducha-fria-30-segundos-estudio-3018-adultos-29-por-ciento-bajas.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mundosaber-gepc.onrender.com/es/salud/ducha-fria-30-segundos-estudio-3018-adultos-29-por-ciento-bajas.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/es/salud/ducha-fria-30-segundos-estudio-3018-adultos-29-por-ciento-bajas.html"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/pt/curiosidades/por-que-corpo-treme-frio-calafrio-musculos-calor-ciencia.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/curiosidades/por-que-corpo-treme-frio-calafrio-musculos-calor-ciencia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/curiosidades/por-que-corpo-treme-frio-calafrio-musculos-calor-ciencia.html"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/pt/educacao/fracoes-reta-numerica-mental-cerebro-estudo-2026.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/educacao/fracoes-reta-numerica-mental-cerebro-estudo-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/educacao/fracoes-reta-numerica-mental-cerebro-estudo-2026.html"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/pt/fe/josue-1-9-seja-forte-e-corajoso-deus-contigo.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/fe/josue-1-9-seja-forte-e-corajoso-deus-contigo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/fe/josue-1-9-seja-forte-e-corajoso-deus-contigo.html"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/pt/noticias-virais/webb-ngc-7027-moleculas-carbono-nitrogenio-nebulosa-2026.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/noticias-virais/webb-ngc-7027-moleculas-carbono-nitrogenio-nebulosa-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/noticias-virais/webb-ngc-7027-moleculas-carbono-nitrogenio-nebulosa-2026.html"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundosaber-gepc.onrender.com/pt/saude/gordura-trans-oms-menos-1-por-cento-2-2-gramas-dia.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mundosaber-gepc.onrender.com/pt/saude/gordura-trans-oms-menos-1-por-cento-2-2-gramas-dia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mundosaber-gepc.onrender.com/pt/saude/gordura-trans-oms-menos-1-por-cento-2-2-gramas-dia.html"/>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
 </urlset>
